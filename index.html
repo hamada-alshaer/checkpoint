@@ -90,6 +90,14 @@ section.alt{background:var(--surface);border-block:1px solid var(--line)}
 .sec-head{display:flex;align-items:baseline;gap:14px;margin-bottom:20px}
 .sec-head h2{font-size:clamp(20px,3.4vw,27px);font-weight:800;margin:0;letter-spacing:-.3px;color:var(--brand-dark)}
 .sec-head .line{flex:1;height:1px;background:var(--line)}
+/* per-section heading colours */
+section[data-c="green"]{--hc:#155445}
+section[data-c="teal"]{--hc:#0E6B72}
+section[data-c="blue"]{--hc:#2C5A8C}
+section[data-c="amber"]{--hc:#8A5A12}
+section[data-c] .sec-head h2{color:var(--hc)}
+section[data-c] .sec-head .line{height:2px;background:var(--hc);opacity:.32}
+section[data-c] .card h3,section[data-c] .stage h3{color:var(--hc)}
 .sec-head .tag{font-size:12.5px;font-weight:700;color:#7A5713;background:var(--gold-soft);
   border-radius:999px;padding:3px 11px;white-space:nowrap}
 p{margin:0 0 12px}
@@ -181,6 +189,9 @@ footer.site{background:#14302A;color:#D6E3DE;padding:30px 0 26px;font-size:14px;
 footer.site .cols{display:flex;flex-wrap:wrap;gap:24px;justify-content:space-between}
 footer.site b{color:#fff;font-size:15.5px;display:block;margin-bottom:6px}
 footer.site .fine{border-top:1px solid rgba(255,255,255,.12);margin-top:22px;padding-top:14px;font-size:12.5px;color:#9FB6AE}
+footer.site .team div{margin-bottom:10px}
+footer.site .team span{display:block;font-size:12px;color:#9FB6AE;line-height:1.5}
+footer.site .team strong{color:#fff;font-weight:700;font-size:14.5px;direction:ltr;display:block}
 [hidden]{display:none !important}
 
 </style>
@@ -212,7 +223,7 @@ footer.site .fine{border-top:1px solid rgba(255,255,255,.12);margin-top:22px;pad
   </div>
 </div>
 
-<section class="alt" id="schools">
+<section data-c="teal" class="alt" id="schools">
   <div class="wrap">
     <div class="sec-head">
       <h2 data-ar="المدارس" data-en="Schools">المدارس</h2>
@@ -239,7 +250,7 @@ footer.site .fine{border-top:1px solid rgba(255,255,255,.12);margin-top:22px;pad
   </div>
 </section>
 
-<section id="about">
+<section data-c="green" id="about">
   <div class="wrap">
     <div class="sec-head">
       <h2 data-ar="ما هي اختبارات Checkpoint؟" data-en="What are Checkpoint exams?">ما هي اختبارات Checkpoint؟</h2>
@@ -254,7 +265,7 @@ footer.site .fine{border-top:1px solid rgba(255,255,255,.12);margin-top:22px;pad
   </div>
 </section>
 
-<section class="alt" id="why">
+<section data-c="blue" class="alt" id="why">
   <div class="wrap">
     <div class="sec-head">
       <h2 data-ar="لماذا هي مهمة للطلاب؟" data-en="Why they matter for learners">لماذا هي مهمة للطلاب؟</h2>
@@ -275,7 +286,7 @@ footer.site .fine{border-top:1px solid rgba(255,255,255,.12);margin-top:22px;pad
   </div>
 </section>
 
-<section id="subjects">
+<section data-c="amber" id="subjects">
   <div class="wrap">
     <div class="sec-head">
       <h2 data-ar="المواد وأرقامها" data-en="Subjects and codes">المواد وأرقامها</h2>
@@ -310,7 +321,7 @@ footer.site .fine{border-top:1px solid rgba(255,255,255,.12);margin-top:22px;pad
   </div>
 </section>
 
-<section class="alt" id="registration">
+<section data-c="green" class="alt" id="registration">
   <div class="wrap">
     <div class="sec-head">
       <h2 data-ar="التسجيل والرسوم" data-en="Registration and fees">التسجيل والرسوم</h2>
@@ -340,7 +351,7 @@ footer.site .fine{border-top:1px solid rgba(255,255,255,.12);margin-top:22px;pad
   </div>
 </section>
 
-<section id="stages">
+<section data-c="teal" id="stages">
   <div class="wrap">
     <div class="sec-head">
       <h2 data-ar="المراحل" data-en="Stages">المراحل</h2>
@@ -388,6 +399,17 @@ footer.site .fine{border-top:1px solid rgba(255,255,255,.12);margin-top:22px;pad
         <a href="index.html" data-ar="الصفحة الرئيسية" data-en="Home">الصفحة الرئيسية</a><br>
         <a href="primary.html" data-ar="المرحلة الابتدائية" data-en="Primary">المرحلة الابتدائية</a><br>
         <a href="secondary.html" data-ar="المرحلة المتوسطة" data-en="Lower Secondary">المرحلة المتوسطة</a>
+      </div>
+      <div class="team">
+        <b data-ar="الفريق" data-en="Team">الفريق</b>
+        <div>
+          <span data-ar="مسؤول الاختبارات" data-en="Exam Officer">مسؤول الاختبارات</span>
+          <strong>Hamada Alshaer</strong>
+        </div>
+        <div>
+          <span data-ar="رئيس قطاع التعليم" data-en="Head of Education Sector">رئيس قطاع التعليم</span>
+          <strong>Dr. Samer Abo Eisha</strong>
+        </div>
       </div>
       <div style="max-width:34ch">
         <b data-ar="ملاحظة" data-en="Note">ملاحظة</b>

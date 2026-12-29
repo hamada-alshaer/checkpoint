@@ -90,6 +90,14 @@ section.alt{background:var(--surface);border-block:1px solid var(--line)}
 .sec-head{display:flex;align-items:baseline;gap:14px;margin-bottom:20px}
 .sec-head h2{font-size:clamp(20px,3.4vw,27px);font-weight:800;margin:0;letter-spacing:-.3px;color:var(--brand-dark)}
 .sec-head .line{flex:1;height:1px;background:var(--line)}
+/* per-section heading colours */
+section[data-c="green"]{--hc:#155445}
+section[data-c="teal"]{--hc:#0E6B72}
+section[data-c="blue"]{--hc:#2C5A8C}
+section[data-c="amber"]{--hc:#8A5A12}
+section[data-c] .sec-head h2{color:var(--hc)}
+section[data-c] .sec-head .line{height:2px;background:var(--hc);opacity:.32}
+section[data-c] .card h3,section[data-c] .stage h3{color:var(--hc)}
 .sec-head .tag{font-size:12.5px;font-weight:700;color:#7A5713;background:var(--gold-soft);
   border-radius:999px;padding:3px 11px;white-space:nowrap}
 p{margin:0 0 12px}
@@ -181,6 +189,9 @@ footer.site{background:#14302A;color:#D6E3DE;padding:30px 0 26px;font-size:14px;
 footer.site .cols{display:flex;flex-wrap:wrap;gap:24px;justify-content:space-between}
 footer.site b{color:#fff;font-size:15.5px;display:block;margin-bottom:6px}
 footer.site .fine{border-top:1px solid rgba(255,255,255,.12);margin-top:22px;padding-top:14px;font-size:12.5px;color:#9FB6AE}
+footer.site .team div{margin-bottom:10px}
+footer.site .team span{display:block;font-size:12px;color:#9FB6AE;line-height:1.5}
+footer.site .team strong{color:#fff;font-weight:700;font-size:14.5px;direction:ltr;display:block}
 [hidden]{display:none !important}
 
 </style>
@@ -210,7 +221,7 @@ footer.site .fine{border-top:1px solid rgba(255,255,255,.12);margin-top:22px;pad
   </div>
 </div>
 
-<section id="syllabus">
+<section data-c="green" id="syllabus">
   <div class="wrap">
     <div class="sec-head">
       <h2 data-ar="المنهج والأوراق" data-en="Syllabus and papers">المنهج والأوراق</h2>
@@ -245,7 +256,7 @@ footer.site .fine{border-top:1px solid rgba(255,255,255,.12);margin-top:22px;pad
   </div>
 </section>
 
-<section class="alt" id="dates">
+<section data-c="teal" class="alt" id="dates">
   <div class="wrap">
     <div class="sec-head">
       <h2 data-ar="مواعيد الاختبارات — مايو 2027" data-en="Test dates — May 2027">مواعيد الاختبارات — مايو 2027</h2>
@@ -270,7 +281,7 @@ footer.site .fine{border-top:1px solid rgba(255,255,255,.12);margin-top:22px;pad
   </div>
 </section>
 
-<section id="fees">
+<section data-c="blue" id="fees">
   <div class="wrap">
     <div class="sec-head">
       <h2 data-ar="الرسوم" data-en="Fees">الرسوم</h2>
@@ -292,7 +303,7 @@ footer.site .fine{border-top:1px solid rgba(255,255,255,.12);margin-top:22px;pad
   </div>
 </section>
 
-<section class="alt" id="papers">
+<section data-c="amber" class="alt" id="papers">
   <div class="wrap">
     <div class="sec-head">
       <h2 data-ar="أوراق الامتحانات السابقة" data-en="Past exam papers">أوراق الامتحانات السابقة</h2>
@@ -321,6 +332,17 @@ footer.site .fine{border-top:1px solid rgba(255,255,255,.12);margin-top:22px;pad
         <a href="index.html" data-ar="الصفحة الرئيسية" data-en="Home">الصفحة الرئيسية</a><br>
         <a href="primary.html" data-ar="المرحلة الابتدائية" data-en="Primary">المرحلة الابتدائية</a><br>
         <a href="secondary.html" data-ar="المرحلة المتوسطة" data-en="Lower Secondary">المرحلة المتوسطة</a>
+      </div>
+      <div class="team">
+        <b data-ar="الفريق" data-en="Team">الفريق</b>
+        <div>
+          <span data-ar="مسؤول الاختبارات" data-en="Exam Officer">مسؤول الاختبارات</span>
+          <strong>Hamada Alshaer</strong>
+        </div>
+        <div>
+          <span data-ar="رئيس قطاع التعليم" data-en="Head of Education Sector">رئيس قطاع التعليم</span>
+          <strong>Dr. Samer Abo Eisha</strong>
+        </div>
       </div>
       <div style="max-width:34ch">
         <b data-ar="ملاحظة" data-en="Note">ملاحظة</b>
