@@ -62,6 +62,19 @@ header.site{background:var(--surface);box-shadow:0 1px 0 var(--line)}
   .lang button{font-size:11.5px;padding:4px 7px}
 }
 
+/* quick nav under the language toggle */
+.quicknav{padding:12px 0 14px}
+.qnav{display:flex;justify-content:center;gap:8px;max-width:460px;margin:0 auto;direction:ltr}
+.qnav a{flex:1 1 0;min-width:0;text-align:center;font-family:inherit;font-size:15px;font-weight:700;
+  color:#4A625C;background:var(--surface);border:1px solid var(--line);border-radius:999px;
+  padding:11px 10px;white-space:nowrap;box-shadow:0 1px 2px rgba(22,48,43,.05)}
+.qnav a.on{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 2px 8px rgba(21,84,69,.18)}
+.qnav a:hover{border-color:var(--brand)}
+html[dir="rtl"] .qnav{direction:ltr}
+@media(max-width:560px){.qnav{max-width:100%;gap:6px;margin:0 -6px}
+  .qnav a{font-size:12.5px;padding:11px 4px}}
+@media(max-width:380px){.qnav a{font-size:11.8px;padding:10px 3px}}
+
 /* schools */
 .school-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
 .school{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:18px 14px 14px;
@@ -231,6 +244,11 @@ html[dir="ltr"] footer.site .links a,html[dir="ltr"] footer.site .links b{text-a
     <div class="lang" role="group" aria-label="Language">
       <button type="button" data-lang="ar" class="on">عربي</button>
       <button type="button" data-lang="en">English</button>
+    </div>
+  </div>
+  <div class="quicknav">
+    <div class="wrap">
+      <nav class="qnav" aria-label="Sections"><a class="qtab" href="index.html" data-ar="الرئيسية" data-en="Home">الرئيسية</a><a class="qtab on" href="primary.html" aria-current="page" data-ar="الابتدائية" data-en="Primary">الابتدائية</a><a class="qtab" href="secondary.html" data-ar="المتوسطة" data-en="Lower Secondary">المتوسطة</a></nav>
     </div>
   </div>
   <div class="wrap brandrow">
