@@ -207,9 +207,11 @@ td.code,th.code{font-variant-numeric:tabular-nums;white-space:nowrap}
 
 /* footer */
 footer.site{background:#14302A;color:#D6E3DE;padding:30px 0 26px;font-size:14px;margin-top:10px}
-footer.site .cols{display:flex;flex-wrap:wrap;gap:24px;justify-content:space-between}
+footer.site .cols{display:flex;flex-wrap:wrap;gap:24px 40px;justify-content:space-between}
 footer.site b{color:#fff;font-size:15.5px;display:block;margin-bottom:6px}
 footer.site .fine{border-top:1px solid rgba(255,255,255,.12);margin-top:22px;padding-top:14px;font-size:12.5px;color:#9FB6AE}
+footer.site .fine div{line-height:1.7}
+footer.site .cols>div{min-width:150px}
 footer.site .team div{margin-bottom:10px}
 footer.site .team span{display:block;font-size:12px;color:#9FB6AE;line-height:1.5}
 footer.site .team strong{color:#fff;font-weight:700;font-size:14.5px;direction:ltr;display:block}
@@ -401,11 +403,6 @@ footer.site .team strong{color:#fff;font-weight:700;font-size:14.5px;direction:l
 <footer class="site">
   <div class="wrap">
     <div class="cols">
-      <div style="max-width:38ch">
-        <b>Checkpoint Exams</b>
-        <span data-ar="اختبارات كامبريدج Checkpoint للمرحلتين الابتدائية والمتوسطة: المواد، المواعيد، الرسوم، وأوراق السنوات السابقة."
-              data-en="Cambridge Checkpoint for Primary and Lower Secondary: subjects, dates, fees and past papers.">اختبارات كامبريدج Checkpoint للمرحلتين الابتدائية والمتوسطة: المواد، المواعيد، الرسوم، وأوراق السنوات السابقة.</span>
-      </div>
       <div>
         <b data-ar="روابط سريعة" data-en="Quick links">روابط سريعة</b>
         <a href="index.html" data-ar="الصفحة الرئيسية" data-en="Home">الصفحة الرئيسية</a><br>
@@ -423,15 +420,11 @@ footer.site .team strong{color:#fff;font-weight:700;font-size:14.5px;direction:l
           <strong>Dr. Samer Abo Eisha</strong>
         </div>
       </div>
-      <div style="max-width:34ch">
-        <b data-ar="ملاحظة" data-en="Note">ملاحظة</b>
-        <span data-ar="الموقع مخصص للمعلمين والمشرفين داخل المدرسة. أوراق الاختبارات تُستخدم للتدريب داخل المدرسة فقط."
-              data-en="This site is for teachers and supervisors at the school. Past papers are for internal school practice only.">الموقع مخصص للمعلمين والمشرفين داخل المدرسة. أوراق الاختبارات تُستخدم للتدريب داخل المدرسة فقط.</span>
-      </div>
     </div>
     <div class="fine">
-      <span data-ar="آخر تحديث: 29 ديسمبر 2026 · المصدر الرسمي للمواعيد: جدول كامبريدج لمايو 2027 (النسخة 1، نوفمبر 2026)."
-            data-en="Last updated: 29 December 2026 · Dates source: Cambridge May 2027 timetable (Version 1, November 2026).">آخر تحديث: 29 ديسمبر 2026 · المصدر الرسمي للمواعيد: جدول كامبريدج لمايو 2027 (النسخة 1، نوفمبر 2026).</span>
+      <div data-ar="آخر تحديث: 29 ديسمبر 2026" data-en="Last updated: 29 December 2026">آخر تحديث: 29 ديسمبر 2026</div>
+      <div data-ar="المصدر الرسمي للمواعيد: جدول كامبريدج لمايو 2027 (النسخة 1، نوفمبر 2026)."
+           data-en="Dates source: Cambridge May 2027 timetable (Version 1, November 2026).">المصدر الرسمي للمواعيد: جدول كامبريدج لمايو 2027 (النسخة 1، نوفمبر 2026).</div>
     </div>
   </div>
 </footer>
