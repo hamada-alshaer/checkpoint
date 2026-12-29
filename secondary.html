@@ -205,17 +205,22 @@ td.code,th.code{font-variant-numeric:tabular-nums;white-space:nowrap}
 
 /* footer */
 footer.site{background:#14302A;color:#D6E3DE;padding:30px 0 26px;font-size:14.5px;margin-top:10px}
-footer.site .cols{display:flex;flex-direction:column;gap:22px;align-items:flex-start}
-html[dir="rtl"] footer.site .cols{align-items:flex-end}
+footer.site .cols{display:flex;flex-direction:column;gap:22px;align-items:stretch}
 footer.site .team{display:flex;flex-direction:column;gap:22px}
+footer.site .links,footer.site .grp{text-align:inherit}
 footer.site b{color:#fff;font-size:13.5px;font-weight:700;display:block;margin:0 0 4px}
-footer.site .links a{display:block;line-height:1.6}
+footer.site .links a{display:block;line-height:1.55;text-align:inherit}
 footer.site .fine{border-top:1px solid rgba(255,255,255,.12);margin-top:24px;padding-top:14px;font-size:12.5px;color:#9FB6AE}
 footer.site .fine div{line-height:1.7}
 footer.site .team .grp strong,footer.site .team .grp a{display:block;color:#CFE3DB;font-weight:700;font-size:14.5px;
-  direction:ltr;unicode-bidi:isolate;text-align:inherit;line-height:1.6}
-footer.site .team .grp a{width:max-content;border-bottom:1px solid rgba(207,227,219,.35)}
-footer.site .team .grp a:hover{border-bottom-color:#CFE3DB}
+  direction:ltr;unicode-bidi:isolate;text-align:inherit;line-height:1.55}
+footer.site .team .grp a{text-decoration:underline;text-decoration-color:rgba(207,227,219,.45);
+  text-underline-offset:3px;text-decoration-thickness:1px}
+footer.site .team .grp a:hover{text-decoration-color:#CFE3DB}
+html[dir="rtl"] footer.site .team .grp strong,html[dir="rtl"] footer.site .team .grp a,
+html[dir="rtl"] footer.site .links a,html[dir="rtl"] footer.site .links b{text-align:right}
+html[dir="ltr"] footer.site .team .grp strong,html[dir="ltr"] footer.site .team .grp a,
+html[dir="ltr"] footer.site .links a,html[dir="ltr"] footer.site .links b{text-align:left}
 [hidden]{display:none !important}
 
 </style>
@@ -362,8 +367,8 @@ footer.site .team .grp a:hover{border-bottom-color:#CFE3DB}
     <div class="cols">
       <div class="links">
         <b data-ar="روابط سريعة" data-en="Quick links">روابط سريعة</b>
-        <a href="index.html" data-ar="الصفحة الرئيسية" data-en="Home">الصفحة الرئيسية</a><br>
-        <a href="primary.html" data-ar="المرحلة الابتدائية" data-en="Primary">المرحلة الابتدائية</a><br>
+        <a href="index.html" data-ar="الصفحة الرئيسية" data-en="Home">الصفحة الرئيسية</a>
+        <a href="primary.html" data-ar="المرحلة الابتدائية" data-en="Primary">المرحلة الابتدائية</a>
         <a href="secondary.html" data-ar="المرحلة المتوسطة" data-en="Lower Secondary">المرحلة المتوسطة</a>
       </div>
       <div class="team">
