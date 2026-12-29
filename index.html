@@ -30,24 +30,24 @@ a{color:inherit;text-decoration:none}
 /* header */
 header.site{background:var(--surface);position:sticky;top:0;z-index:30;box-shadow:0 1px 0 var(--line)}
 .schoolbar{border-top:1px solid var(--line);background:#FBFAF6}
-.schoolbar .wrap{display:flex;align-items:center;justify-content:center;gap:36px;padding-block:10px}
-.schoolbar img{height:44px;width:auto;object-fit:contain}
+.schoolbar .wrap{display:flex;align-items:center;justify-content:center;gap:40px;padding-block:12px}
+.schoolbar img{height:58px;width:auto;object-fit:contain}
 @media(max-width:560px){
   .schoolbar .wrap{gap:16px;padding-block:8px}
-  .schoolbar img{height:30px}
+  .schoolbar img{height:40px}
 }
 .bar{display:flex;align-items:center;gap:12px;padding-block:12px}
 .logo-slot{width:50px;height:50px;border-radius:14px;flex:0 0 auto;border:1.5px dashed #C9C2AE;
   background:#FBFAF6;display:grid;place-items:center;font-size:10px;line-height:1.25;color:#9A937F;text-align:center}
 .brandmark{flex:0 0 auto;display:flex;align-items:center}
-.brandmark img{height:52px;width:auto;display:block}
+.brandmark img{height:64px;width:auto;display:block}
 .brandtext{display:flex;flex-direction:column;line-height:1.3}
 .brandtext b{font-size:18px;font-weight:800;letter-spacing:-.2px;white-space:nowrap}
 @media(max-width:430px){
   .brandtext b{font-size:15.5px}
   .brandtext span{display:none}
   .logo-slot{width:42px;height:42px;border-radius:12px;font-size:9px}
-  .brandmark img{height:42px}
+  .brandmark img{height:52px}
   .lang button{font-size:13px;padding:5px 10px}
   .bar{gap:9px}
 }
@@ -57,7 +57,7 @@ header.site{background:var(--surface);position:sticky;top:0;z-index:30;box-shado
   .lang button{font-size:12px;padding:4px 8px}
 }
 @media(max-width:340px){
-  .brandmark img{height:36px}
+  .brandmark img{height:44px}
   .brandtext b{font-size:12.5px}
   .lang{padding:3px}
   .lang button{font-size:11.5px;padding:4px 7px}
@@ -95,12 +95,12 @@ h1{font-size:clamp(27px,5.4vw,44px);line-height:1.35;font-weight:800;margin:14px
 
 /* tabs */
 .tabbar{background:var(--bg);padding:16px 0 4px}
-.tabs{display:flex;gap:7px;overflow-x:auto;scrollbar-width:none;-ms-overflow-style:none}
+.tabs{display:flex;flex-wrap:wrap;justify-content:center;gap:7px;overflow-x:auto;scrollbar-width:none;-ms-overflow-style:none}
 .tabs::-webkit-scrollbar{display:none}
 .tabs button{flex:0 0 auto;font-family:inherit;font-size:14.5px;font-weight:700;color:#4A625C;
   background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:9px 16px;cursor:pointer;white-space:nowrap}
 .tabs button.on{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 2px 8px rgba(21,84,69,.18)}
-@media(max-width:480px){.tabbar{padding:12px 0 2px}.tabs{flex-wrap:wrap;overflow:visible;gap:6px}.tabs button{font-size:13.5px;padding:8px 13px}}
+@media(max-width:480px){.tabbar{padding:12px 0 2px}.tabs{overflow:visible;gap:5px}.tabs button{font-size:12.8px;padding:8px 10px}}
 
 /* sections */
 section{padding:34px 0;scroll-margin-top:84px}
@@ -237,7 +237,6 @@ footer.site .team strong{color:#fff;font-weight:700;font-size:14.5px;direction:l
 </div>
 <div class="hero">
   <div class="wrap">
-    <span class="eyebrow" data-ar="◆ للمعلمين والمشرفين فقط" data-en="◆ For teachers and supervisors only">◆ للمعلمين والمشرفين فقط</span>
     <h1>Checkpoint Exams</h1>
     <p class="sub" data-ar="اختبارات كامبريدج للتقييم — المرحلة الابتدائية والمرحلة المتوسطة"
        data-en="Cambridge assessment tests — Primary and Lower Secondary">اختبارات كامبريدج للتقييم — المرحلة الابتدائية والمرحلة المتوسطة</p>
@@ -245,7 +244,7 @@ footer.site .team strong{color:#fff;font-weight:700;font-size:14.5px;direction:l
        data-en="Everything a teacher or supervisor needs in one place: what Checkpoint is, why it matters, the subjects and their codes, the May 2027 dates, fees, and past papers for each stage.">كل ما يحتاجه المعلم والمشرف في مكان واحد: تعريف الاختبارات وأهميتها، المواد وأرقامها، مواعيد مايو 2027، الرسوم، وأوراق السنوات السابقة لكل مرحلة.</p>
   </div>
 </div>
-<div class="tabbar"><div class="wrap"><nav class="tabs" role="tablist" aria-label="Sections"><button type="button" role="tab" class="on" data-tab="about" data-ar="ما هي؟" data-en="What is it?" aria-selected="true">ما هي؟</button><button type="button" role="tab" data-tab="why" data-ar="لماذا مهمة؟" data-en="Why it matters" aria-selected="false">لماذا مهمة؟</button><button type="button" role="tab" data-tab="subjects" data-ar="المواد" data-en="Subjects" aria-selected="false">المواد</button><button type="button" role="tab" data-tab="registration" data-ar="التسجيل والرسوم" data-en="Registration & fees" aria-selected="false">التسجيل والرسوم</button><button type="button" role="tab" data-tab="stages" data-ar="المراحل" data-en="Stages" aria-selected="false">المراحل</button></nav></div></div>
+<div class="tabbar"><div class="wrap"><nav class="tabs" role="tablist" aria-label="Sections"><button type="button" role="tab" class="on" data-tab="about" data-ar="التعريف بالاختبارات" data-en="About the exams" aria-selected="true">التعريف بالاختبارات</button><button type="button" role="tab" data-tab="why" data-ar="أهمية الاختبارات" data-en="Why they matter" aria-selected="false">أهمية الاختبارات</button><button type="button" role="tab" data-tab="subjects" data-ar="المواد المتضمنة" data-en="Included subjects" aria-selected="false">المواد المتضمنة</button><button type="button" role="tab" data-tab="registration" data-ar="التسجيل والرسوم" data-en="Registration & fees" aria-selected="false">التسجيل والرسوم</button><button type="button" role="tab" data-tab="stages" data-ar="المراحل" data-en="Stages" aria-selected="false">المراحل</button></nav></div></div>
 
 <section data-c="green" id="about" data-panel="about">
   <div class="wrap">
