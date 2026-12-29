@@ -15,7 +15,7 @@
 :root{
   --bg:#F6F4EC; --surface:#FFFFFF; --ink:#16302B; --muted:#5E736D;
   --brand:#1E6F5C; --brand-dark:#155445; --brand-soft:#E4F0EA;
-  --gold:#C08A2E; --gold-soft:#F7EDD8; --line:#E4DFD1;
+  --gold:#C08A2E; --gold-soft:#F7EDD8; --line:#E4DFD1; --h-blue:#1D4E89;
   --radius:18px; --shadow:0 10px 30px rgba(22,48,43,.07);
 }
 *{box-sizing:border-box}
@@ -93,6 +93,15 @@ h1{font-size:clamp(27px,5.4vw,44px);line-height:1.35;font-weight:800;margin:14px
 .sub{font-size:clamp(16px,2.4vw,19px);color:var(--brand-dark);font-weight:700;margin:0}
 .lead{margin:12px 0 0;max-width:62ch;color:#3D5751;font-size:17px}
 
+/* tabs */
+.tabbar{background:var(--bg);padding:16px 0 4px}
+.tabs{display:flex;gap:7px;overflow-x:auto;scrollbar-width:none;-ms-overflow-style:none}
+.tabs::-webkit-scrollbar{display:none}
+.tabs button{flex:0 0 auto;font-family:inherit;font-size:14.5px;font-weight:700;color:#4A625C;
+  background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:9px 16px;cursor:pointer;white-space:nowrap}
+.tabs button.on{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 2px 8px rgba(21,84,69,.18)}
+@media(max-width:480px){.tabbar{padding:12px 0 2px}.tabs{flex-wrap:wrap;overflow:visible;gap:6px}.tabs button{font-size:13.5px;padding:8px 13px}}
+
 /* sections */
 section{padding:34px 0;scroll-margin-top:84px}
 section.alt{background:var(--surface);border-block:1px solid var(--line)}
@@ -100,13 +109,10 @@ section.alt{background:var(--surface);border-block:1px solid var(--line)}
 .sec-head h2{font-size:clamp(20px,3.4vw,27px);font-weight:800;margin:0;letter-spacing:-.3px;color:var(--brand-dark)}
 .sec-head .line{flex:1;height:1px;background:var(--line)}
 /* per-section heading colours */
-section[data-c="green"]{--hc:#155445}
-section[data-c="teal"]{--hc:#0E6B72}
-section[data-c="blue"]{--hc:#2C5A8C}
-section[data-c="amber"]{--hc:#8A5A12}
-section[data-c] .sec-head h2{color:var(--hc)}
-section[data-c] .sec-head .line{height:2px;background:var(--hc);opacity:.32}
-section[data-c] .card h3,section[data-c] .stage h3{color:var(--hc)}
+h1{color:var(--h-blue)}
+.sec-head h2{color:var(--h-blue)}
+.sec-head .line{height:2px;background:var(--h-blue);opacity:.26}
+.card h3,.stage h3{color:var(--h-blue)}
 .sec-head .tag{font-size:12.5px;font-weight:700;color:#7A5713;background:var(--gold-soft);
   border-radius:999px;padding:3px 11px;white-space:nowrap}
 p{margin:0 0 12px}
@@ -223,10 +229,10 @@ footer.site .team strong{color:#fff;font-weight:700;font-size:14.5px;direction:l
 </header>
 <div class="schoolbar" id="schools" aria-label="Schools">
     <div class="wrap">
-      <img src="logo-alnokhba.png" alt="مدارس النخبة التربوية — Al Nokhba Educational Schools">
-      <img src="logo-mas.png" alt="MAS Schools">
-      <img src="logo-unaizah.png" alt="مدارس عنيزة العالمية — Unaizah International Schools">
-      <img src="logo-childhood.png" alt="مدارس مملكة الطفولة العالمية — Childhood Kingdom International Schools">
+      <img src="logo-alnokhba.png" width="204" height="240" loading="eager" decoding="sync" alt="مدارس النخبة التربوية — Al Nokhba Educational Schools">
+      <img src="logo-mas.png" width="240" height="240" loading="eager" decoding="sync" alt="MAS Schools">
+      <img src="logo-unaizah.png" width="218" height="240" loading="eager" decoding="sync" alt="مدارس عنيزة العالمية — Unaizah International Schools">
+      <img src="logo-childhood.png" width="240" height="210" loading="eager" decoding="sync" alt="مدارس مملكة الطفولة العالمية — Childhood Kingdom International Schools">
   </div>
 </div>
 <div class="hero">
@@ -237,8 +243,9 @@ footer.site .team strong{color:#fff;font-weight:700;font-size:14.5px;direction:l
     <p class="sub" data-ar="الصفان الخامس والسادس · Grade 5 &amp; 6" data-en="Grades 5 and 6">الصفان الخامس والسادس · Grade 5 &amp; 6</p>
   </div>
 </div>
+<div class="tabbar"><div class="wrap"><nav class="tabs" role="tablist" aria-label="Sections"><button type="button" role="tab" class="on" data-tab="syllabus" data-ar="المنهج والأوراق" data-en="Syllabus" aria-selected="true">المنهج والأوراق</button><button type="button" role="tab" data-tab="dates" data-ar="المواعيد" data-en="Dates" aria-selected="false">المواعيد</button><button type="button" role="tab" data-tab="fees" data-ar="الرسوم" data-en="Fees" aria-selected="false">الرسوم</button><button type="button" role="tab" data-tab="papers" data-ar="أوراق سابقة" data-en="Past papers" aria-selected="false">أوراق سابقة</button></nav></div></div>
 
-<section data-c="green" id="syllabus">
+<section data-c="green" id="syllabus" data-panel="syllabus">
   <div class="wrap">
     <div class="sec-head">
       <h2 data-ar="المنهج والأوراق" data-en="Syllabus and papers">المنهج والأوراق</h2>
@@ -273,7 +280,7 @@ footer.site .team strong{color:#fff;font-weight:700;font-size:14.5px;direction:l
   </div>
 </section>
 
-<section data-c="teal" class="alt" id="dates">
+<section data-c="teal" class="alt" id="dates" data-panel="dates">
   <div class="wrap">
     <div class="sec-head">
       <h2 data-ar="مواعيد الاختبارات — مايو 2027" data-en="Test dates — May 2027">مواعيد الاختبارات — مايو 2027</h2>
@@ -298,7 +305,7 @@ footer.site .team strong{color:#fff;font-weight:700;font-size:14.5px;direction:l
   </div>
 </section>
 
-<section data-c="blue" id="fees">
+<section data-c="blue" id="fees" data-panel="fees">
   <div class="wrap">
     <div class="sec-head">
       <h2 data-ar="الرسوم" data-en="Fees">الرسوم</h2>
@@ -320,7 +327,7 @@ footer.site .team strong{color:#fff;font-weight:700;font-size:14.5px;direction:l
   </div>
 </section>
 
-<section data-c="amber" class="alt" id="papers">
+<section data-c="amber" class="alt" id="papers" data-panel="papers">
   <div class="wrap">
     <div class="sec-head">
       <h2 data-ar="أوراق الامتحانات السابقة" data-en="Past exam papers">أوراق الامتحانات السابقة</h2>
@@ -399,6 +406,34 @@ footer.site .team strong{color:#fff;font-weight:700;font-size:14.5px;direction:l
     document.querySelectorAll('.lang button').forEach(function(b){
       b.addEventListener('click',function(){ apply(b.getAttribute('data-lang')); });
     });
+    var secTabs=document.querySelectorAll('.tabs button');
+    if(secTabs.length){
+      var bar=document.querySelector('.tabbar');
+      function showTab(id){
+        secTabs.forEach(function(t){
+          var on=t.getAttribute('data-tab')===id;
+          t.classList.toggle('on',on);
+          t.setAttribute('aria-selected',on?'true':'false');
+        });
+        document.querySelectorAll('[data-panel]').forEach(function(p){
+          p.hidden = (p.getAttribute('data-panel')!==id);
+        });
+      }
+      var ids=Array.prototype.map.call(secTabs,function(t){return t.getAttribute('data-tab')});
+      secTabs.forEach(function(t){
+        t.addEventListener('click',function(){
+          var id=t.getAttribute('data-tab');
+          showTab(id);
+          try{ history.replaceState(null,'','#'+id); }catch(e){}
+          if(bar){
+            var y=bar.getBoundingClientRect().top+window.pageYOffset-70;
+            window.scrollTo({top:y<0?0:y,behavior:'smooth'});
+          }
+        });
+      });
+      var h=(location.hash||'').replace('#','');
+      showTab(ids.indexOf(h)>=0?h:ids[0]);
+    }
     var tabs=document.querySelectorAll('.years button');
     if(tabs.length){
       tabs.forEach(function(t){
