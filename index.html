@@ -204,30 +204,18 @@ td.code,th.code{font-variant-numeric:tabular-nums;white-space:nowrap}
 .btn.ghost{background:var(--surface);color:var(--brand-dark);border:1px solid var(--line)}
 
 /* footer */
-footer.site{background:#14302A;color:#D6E3DE;padding:30px 0 26px;font-size:14px;margin-top:10px}
-footer.site .cols{display:grid;direction:ltr;grid-template-columns:max-content max-content;justify-content:space-between;gap:24px 40px;align-items:start}
-html[dir="rtl"] footer.site .cols{grid-template-areas:"team links" "contact links"}
-html[dir="ltr"] footer.site .cols{grid-template-areas:"links team" "contact team"}
-html[dir="rtl"] footer.site .cols>div{direction:rtl}
-html[dir="ltr"] footer.site .cols>div{direction:ltr}
-footer.site .links{grid-area:links}
-footer.site .team{grid-area:team}
-footer.site .contact{grid-area:contact}
-footer.site b{color:#fff;font-size:15.5px;display:block;margin-bottom:6px}
-footer.site .fine{border-top:1px solid rgba(255,255,255,.12);margin-top:22px;padding-top:14px;font-size:12.5px;color:#9FB6AE}
+footer.site{background:#14302A;color:#D6E3DE;padding:30px 0 26px;font-size:14.5px;margin-top:10px}
+footer.site .cols{display:flex;flex-direction:column;gap:22px;align-items:flex-start}
+html[dir="rtl"] footer.site .cols{align-items:flex-end}
+footer.site .team{display:flex;flex-direction:column;gap:22px}
+footer.site b{color:#fff;font-size:13.5px;font-weight:700;display:block;margin:0 0 4px}
+footer.site .links a{display:block;line-height:1.6}
+footer.site .fine{border-top:1px solid rgba(255,255,255,.12);margin-top:24px;padding-top:14px;font-size:12.5px;color:#9FB6AE}
 footer.site .fine div{line-height:1.7}
-footer.site .team{padding-top:24px}
-footer.site .team div{margin-bottom:10px}
-footer.site .team span{display:block;font-size:12px;color:#9FB6AE;line-height:1.5}
-footer.site .team strong{color:#fff;font-weight:700;font-size:14.5px;direction:ltr;display:block}
-html[dir="rtl"] footer.site .team strong{text-align:right}
-html[dir="ltr"] footer.site .team strong{text-align:left}
-footer.site .contact span{display:block;font-size:12px;color:#9FB6AE;line-height:1.5;margin-bottom:4px}
-footer.site .contact a{color:#fff;font-weight:700;font-size:14px;direction:ltr;display:inline-block;unicode-bidi:isolate;border-bottom:1px solid rgba(255,255,255,.35)}
-footer.site .contact a:hover{border-bottom-color:#fff}
-footer.site .contact .telrow{margin-top:6px}
-footer.site .contact .telrow a{font-size:13.5px}
-html[dir="ltr"] footer.site .contact{margin-top:28px;border-top:1px solid rgba(255,255,255,.14);padding-top:16px}
+footer.site .team .grp strong,footer.site .team .grp a{display:block;color:#CFE3DB;font-weight:700;font-size:14.5px;
+  direction:ltr;unicode-bidi:isolate;text-align:inherit;line-height:1.6}
+footer.site .team .grp a{width:max-content;border-bottom:1px solid rgba(207,227,219,.35)}
+footer.site .team .grp a:hover{border-bottom-color:#CFE3DB}
 [hidden]{display:none !important}
 
 </style>
@@ -428,19 +416,19 @@ html[dir="ltr"] footer.site .contact{margin-top:28px;border-top:1px solid rgba(2
         <a href="secondary.html" data-ar="المرحلة المتوسطة" data-en="Lower Secondary">المرحلة المتوسطة</a>
       </div>
       <div class="team">
-        <div>
-          <span data-ar="مسؤول الاختبارات" data-en="Exam Officer">مسؤول الاختبارات</span>
+        <div class="grp">
+          <b data-ar="مسؤول الاختبارات" data-en="Exam Officer">مسؤول الاختبارات</b>
           <strong>Hamada Alshaer</strong>
         </div>
-        <div>
-          <span data-ar="رئيس قطاع التعليم" data-en="Head of Education Sector">رئيس قطاع التعليم</span>
+        <div class="grp">
+          <b data-ar="رئيس قطاع التعليم" data-en="Head of Educational Sector">رئيس قطاع التعليم</b>
           <strong>Dr. Samer Abo Eisha</strong>
         </div>
-      </div>
-      <div class="contact">
-        <span data-ar="تواصل معنا" data-en="Contact us">تواصل معنا</span>
-        <div><a class="mail" href="mailto:hamada-elshaer@detc.sa">hamada-elshaer@detc.sa</a></div>
-        <div class="telrow"><a class="tel" href="tel:0538125531">0538125531</a></div>
+        <div class="grp">
+          <b data-ar="تواصل معنا" data-en="Contact us">تواصل معنا</b>
+          <a class="mail" href="mailto:hamada-elshaer@detc.sa">hamada-elshaer@detc.sa</a>
+          <a class="tel" href="tel:0538125531">0538125531</a>
+        </div>
       </div>
     </div>
     <div class="fine">
