@@ -26,7 +26,14 @@ a{color:inherit;text-decoration:none}
 .en{direction:ltr;unicode-bidi:isolate}
 
 /* header */
-header.site{background:var(--surface);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:30}
+header.site{background:var(--surface);position:sticky;top:0;z-index:30;box-shadow:0 1px 0 var(--line)}
+.schoolbar{border-top:1px solid var(--line);background:#FBFAF6}
+.schoolbar .wrap{display:flex;align-items:center;justify-content:center;gap:36px;padding-block:10px}
+.schoolbar img{height:44px;width:auto;object-fit:contain}
+@media(max-width:560px){
+  .schoolbar .wrap{gap:16px;padding-block:8px}
+  .schoolbar img{height:30px}
+}
 .bar{display:flex;align-items:center;gap:12px;padding-block:12px}
 .logo-slot{width:50px;height:50px;border-radius:14px;flex:0 0 auto;border:1.5px dashed #C9C2AE;
   background:#FBFAF6;display:grid;place-items:center;font-size:10px;line-height:1.25;color:#9A937F;text-align:center}
@@ -212,6 +219,14 @@ footer.site .team strong{color:#fff;font-weight:700;font-size:14.5px;direction:l
     </div>
   </div>
 </header>
+<div class="schoolbar" id="schools" aria-label="Schools">
+    <div class="wrap">
+      <img src="logo-alnokhba.png" alt="مدارس النخبة التربوية — Al Nokhba Educational Schools">
+      <img src="logo-mas.png" alt="MAS Schools">
+      <img src="logo-unaizah.png" alt="مدارس عنيزة العالمية — Unaizah International Schools">
+      <img src="logo-childhood.png" alt="مدارس مملكة الطفولة العالمية — Childhood Kingdom International Schools">
+  </div>
+</div>
 <div class="hero">
   <div class="wrap">
     <span class="eyebrow" data-ar="◆ للمعلمين والمشرفين فقط" data-en="◆ For teachers and supervisors only">◆ للمعلمين والمشرفين فقط</span>
@@ -222,33 +237,6 @@ footer.site .team strong{color:#fff;font-weight:700;font-size:14.5px;direction:l
        data-en="Everything a teacher or supervisor needs in one place: what Checkpoint is, why it matters, the subjects and their codes, the May 2027 dates, fees, and past papers for each stage.">كل ما يحتاجه المعلم والمشرف في مكان واحد: تعريف الاختبارات وأهميتها، المواد وأرقامها، مواعيد مايو 2027، الرسوم، وأوراق السنوات السابقة لكل مرحلة.</p>
   </div>
 </div>
-
-<section data-c="teal" class="alt" id="schools">
-  <div class="wrap">
-    <div class="sec-head">
-      <h2 data-ar="المدارس" data-en="Schools">المدارس</h2>
-      <span class="line"></span>
-    </div>
-    <div class="school-grid">
-      <div class="school">
-        <img src="logo-alnokhba.png" alt="مدارس النخبة التربوية — Al Nokhba Educational Schools">
-        <b data-ar="مدارس النخبة التربوية" data-en="Al Nokhba Educational Schools">مدارس النخبة التربوية</b>
-      </div>
-      <div class="school">
-        <img src="logo-mas.png" alt="MAS Schools">
-        <b data-ar="مدارس MAS" data-en="MAS Schools">مدارس MAS</b>
-      </div>
-      <div class="school">
-        <img src="logo-unaizah.png" alt="مدارس عنيزة العالمية — Unaizah International Schools">
-        <b data-ar="مدارس عنيزة العالمية" data-en="Unaizah International Schools">مدارس عنيزة العالمية</b>
-      </div>
-      <div class="school">
-        <img src="logo-childhood.png" alt="مدارس مملكة الطفولة العالمية — Childhood Kingdom International Schools">
-        <b data-ar="مدارس مملكة الطفولة العالمية" data-en="Childhood Kingdom International Schools">مدارس مملكة الطفولة العالمية</b>
-      </div>
-    </div>
-  </div>
-</section>
 
 <section data-c="green" id="about">
   <div class="wrap">
