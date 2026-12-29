@@ -30,11 +30,11 @@ a{color:inherit;text-decoration:none}
 /* header */
 header.site{background:var(--surface);position:sticky;top:0;z-index:30;box-shadow:0 1px 0 var(--line)}
 .schoolbar{border-top:1px solid var(--line);background:#FBFAF6}
-.schoolbar .wrap{display:flex;align-items:center;justify-content:center;gap:40px;padding-block:12px}
-.schoolbar img{height:58px;width:auto;object-fit:contain}
+.schoolbar .wrap{display:flex;align-items:center;justify-content:center;gap:28px;padding-block:14px}
+.schoolbar img{height:84px;width:auto;max-width:100%;object-fit:contain;flex:0 1 auto}
 @media(max-width:560px){
-  .schoolbar .wrap{gap:16px;padding-block:8px}
-  .schoolbar img{height:40px}
+  .schoolbar .wrap{gap:clamp(8px,2.2vw,14px);padding-block:10px}
+  .schoolbar img{height:clamp(64px,21vw,92px)}
 }
 .bar{display:flex;align-items:center;gap:12px;padding-block:12px}
 .logo-slot{width:50px;height:50px;border-radius:14px;flex:0 0 auto;border:1.5px dashed #C9C2AE;
@@ -207,18 +207,29 @@ td.code,th.code{font-variant-numeric:tabular-nums;white-space:nowrap}
 
 /* footer */
 footer.site{background:#14302A;color:#D6E3DE;padding:30px 0 26px;font-size:14px;margin-top:10px}
-footer.site .cols{display:flex;flex-wrap:wrap;gap:24px 40px;justify-content:space-between}
+footer.site .cols{display:grid;direction:ltr;grid-template-columns:max-content max-content;justify-content:space-between;gap:24px 40px;align-items:start}
+html[dir="rtl"] footer.site .cols{grid-template-areas:"team links" "contact links"}
+html[dir="ltr"] footer.site .cols{grid-template-areas:"links team" "contact team"}
+html[dir="rtl"] footer.site .cols>div{direction:rtl}
+html[dir="ltr"] footer.site .cols>div{direction:ltr}
+footer.site .links{grid-area:links}
+footer.site .team{grid-area:team}
+footer.site .contact{grid-area:contact}
 footer.site b{color:#fff;font-size:15.5px;display:block;margin-bottom:6px}
 footer.site .fine{border-top:1px solid rgba(255,255,255,.12);margin-top:22px;padding-top:14px;font-size:12.5px;color:#9FB6AE}
 footer.site .fine div{line-height:1.7}
-footer.site .cols>div{min-width:150px}
 footer.site .team{padding-top:24px}
 footer.site .team div{margin-bottom:10px}
 footer.site .team span{display:block;font-size:12px;color:#9FB6AE;line-height:1.5}
 footer.site .team strong{color:#fff;font-weight:700;font-size:14.5px;direction:ltr;display:block}
-footer.site .team .mail{margin-top:16px}
-footer.site .team .mail a{color:#fff;font-weight:700;font-size:14px;direction:ltr;display:inline-block;unicode-bidi:isolate;border-bottom:1px solid rgba(255,255,255,.35)}
-footer.site .team .mail a:hover{border-bottom-color:#fff}
+html[dir="rtl"] footer.site .team strong{text-align:right}
+html[dir="ltr"] footer.site .team strong{text-align:left}
+footer.site .contact span{display:block;font-size:12px;color:#9FB6AE;line-height:1.5;margin-bottom:4px}
+footer.site .contact a{color:#fff;font-weight:700;font-size:14px;direction:ltr;display:inline-block;unicode-bidi:isolate;border-bottom:1px solid rgba(255,255,255,.35)}
+footer.site .contact a:hover{border-bottom-color:#fff}
+footer.site .contact .telrow{margin-top:6px}
+footer.site .contact .telrow a{font-size:13.5px}
+html[dir="ltr"] footer.site .contact{margin-top:28px;border-top:1px solid rgba(255,255,255,.14);padding-top:16px}
 [hidden]{display:none !important}
 
 </style>
@@ -250,7 +261,7 @@ footer.site .team .mail a:hover{border-bottom-color:#fff}
 <div class="hero hero-title">
   <div class="wrap">
     <h1>Checkpoint Exams</h1>
-    <p class="h1line" data-ar="اختبارات كامبريدج الدولية" data-en="Cambridge assessment tests">اختبارات كامبريدج الدولية</p>
+    <p class="h1line" data-ar="اختبارات كامبريدج الدولية" data-en="Cambridge assessment exams">اختبارات كامبريدج الدولية</p>
     <p class="h1line" data-ar="المرحلة الابتدائية والمرحلة المتوسطة" data-en="Primary and Lower Secondary">المرحلة الابتدائية والمرحلة المتوسطة</p>
     <p class="lead" data-ar="كل ما يحتاجه المعلم والمشرف في مكان واحد: تعريف الاختبارات وأهميتها، المواد وأرقامها، مواعيد مايو 2027، الرسوم، وأوراق السنوات السابقة لكل مرحلة."
        data-en="Everything a teacher or supervisor needs in one place: what Checkpoint is, why it matters, the subjects and their codes, the May 2027 dates, fees, and past papers for each stage.">كل ما يحتاجه المعلم والمشرف في مكان واحد: تعريف الاختبارات وأهميتها، المواد وأرقامها، مواعيد مايو 2027، الرسوم، وأوراق السنوات السابقة لكل مرحلة.</p>
@@ -407,7 +418,7 @@ footer.site .team .mail a:hover{border-bottom-color:#fff}
 <footer class="site">
   <div class="wrap">
     <div class="cols">
-      <div>
+      <div class="links">
         <b data-ar="روابط سريعة" data-en="Quick links">روابط سريعة</b>
         <a href="index.html" data-ar="الصفحة الرئيسية" data-en="Home">الصفحة الرئيسية</a><br>
         <a href="primary.html" data-ar="المرحلة الابتدائية" data-en="Primary">المرحلة الابتدائية</a><br>
@@ -422,10 +433,11 @@ footer.site .team .mail a:hover{border-bottom-color:#fff}
           <span data-ar="رئيس قطاع التعليم" data-en="Head of Education Sector">رئيس قطاع التعليم</span>
           <strong>Dr. Samer Abo Eisha</strong>
         </div>
-        <div class="mail">
-          <span data-ar="تواصل معنا" data-en="Contact us">تواصل معنا</span>
-          <a href="mailto:hamada-elshaer@detc.sa">hamada-elshaer@detc.sa</a>
-        </div>
+      </div>
+      <div class="contact">
+        <span data-ar="تواصل معنا" data-en="Contact us">تواصل معنا</span>
+        <div><a class="mail" href="mailto:hamada-elshaer@detc.sa">hamada-elshaer@detc.sa</a></div>
+        <div class="telrow"><a class="tel" href="tel:0538125531">0538125531</a></div>
       </div>
     </div>
     <div class="fine">
